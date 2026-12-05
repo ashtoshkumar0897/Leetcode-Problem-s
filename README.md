@@ -674,6 +674,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3499-maximize-active-section-with-trade-i](https://github.com/ashtoshkumar0897/Leetcode-Problem-s/tree/master/3499-maximize-active-section-with-trade-i) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/ashtoshkumar0897/Leetcode-Problem-s/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/ashtoshkumar0897/Leetcode-Problem-s/tree/master/3518-smallest-palindromic-rearrangement-ii) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/ashtoshkumar0897/Leetcode-Problem-s/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3606-coupon-code-validator](https://github.com/ashtoshkumar0897/Leetcode-Problem-s/tree/master/3606-coupon-code-validator) |
 | [3612-process-string-with-special-operations-i](https://github.com/ashtoshkumar0897/Leetcode-Problem-s/tree/master/3612-process-string-with-special-operations-i) |
 | [3614-process-string-with-special-operations-ii](https://github.com/ashtoshkumar0897/Leetcode-Problem-s/tree/master/3614-process-string-with-special-operations-ii) |
@@ -959,6 +960,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3498-reverse-degree-of-a-string](https://github.com/ashtoshkumar0897/Leetcode-Problem-s/tree/master/3498-reverse-degree-of-a-string) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/ashtoshkumar0897/Leetcode-Problem-s/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 | [3555-final-array-state-after-k-multiplication-operations-i](https://github.com/ashtoshkumar0897/Leetcode-Problem-s/tree/master/3555-final-array-state-after-k-multiplication-operations-i) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/ashtoshkumar0897/Leetcode-Problem-s/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3612-process-string-with-special-operations-i](https://github.com/ashtoshkumar0897/Leetcode-Problem-s/tree/master/3612-process-string-with-special-operations-i) |
 | [3614-process-string-with-special-operations-ii](https://github.com/ashtoshkumar0897/Leetcode-Problem-s/tree/master/3614-process-string-with-special-operations-ii) |
 | [3653-xor-after-range-multiplication-queries-i](https://github.com/ashtoshkumar0897/Leetcode-Problem-s/tree/master/3653-xor-after-range-multiplication-queries-i) |
@@ -993,6 +995,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/ashtoshkumar0897/Leetcode-Problem-s/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3445-lexicographically-minimum-string-after-removing-stars](https://github.com/ashtoshkumar0897/Leetcode-Problem-s/tree/master/3445-lexicographically-minimum-string-after-removing-stars) |
 | [3447-clear-digits](https://github.com/ashtoshkumar0897/Leetcode-Problem-s/tree/master/3447-clear-digits) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/ashtoshkumar0897/Leetcode-Problem-s/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Hash Table
 |  |
 | ------- |
