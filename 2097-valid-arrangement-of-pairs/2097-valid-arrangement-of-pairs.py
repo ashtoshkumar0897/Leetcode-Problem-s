@@ -1,39 +1,40 @@
 class Solution:
     def validArrangement(self, pairs):
-        from collections import defaultdict
+        adj = defaultdict(list)
+        deg = defaultdict(int)
 
-        graph = defaultdict(list)
-        indegree = defaultdict(int)
-        outdegree = defaultdict(int)
+        # Build graph
+        for start, end in pairs:
+            adj[start].append(end)
+            deg[start] += 1
+            deg[end] -= 1
 
-        for u, v in pairs:
-            graph[u].append(v)
-            outdegree[u] += 1
-            indegree[v] += 1
+        # Find starting node
+        start = next(iter(deg))
 
-        start = pairs[0][0]
-
-        for node in graph:
-            if outdegree[node] - indegree[node] == 1:
+        for node, d in deg.items():
+            if d == 1:
                 start = node
                 break
 
+        # Iterative Hierholzer's Algorithm
+        stack = [start]
+        rpath = []
+
+        while stack:
+            node = stack[-1]
+
+            if not adj[node]:
+                rpath.append(node)
+                stack.pop()
+            else:
+                nxt = adj[node].pop()
+                stack.append(nxt)
+
+        # Build answer
         ans = []
 
-        def dfs(node):
-            while graph[node]:
-                nxt = graph[node].pop()
-                dfs(nxt)
+        for i in range(len(rpath) - 2, -1, -1):
+            ans.append([rpath[i + 1], rpath[i]])
 
-            ans.append(node)
-
-        dfs(start)
-
-        ans.reverse()
-
-        result = []
-
-        for i in range(len(ans) - 1):
-            result.append([ans[i], ans[i + 1]])
-
-        return result
+        return ans
