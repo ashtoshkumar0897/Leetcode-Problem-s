@@ -723,6 +723,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/ashtoshkumar0897/Leetcode-Problem-s/tree/master/0066-plus-one) |
 | [0166-fraction-to-recurring-decimal](https://github.com/ashtoshkumar0897/Leetcode-Problem-s/tree/master/0166-fraction-to-recurring-decimal) |
 | [0233-number-of-digit-one](https://github.com/ashtoshkumar0897/Leetcode-Problem-s/tree/master/0233-number-of-digit-one) |
+| [0319-bulb-switcher](https://github.com/ashtoshkumar0897/Leetcode-Problem-s/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/ashtoshkumar0897/Leetcode-Problem-s/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/ashtoshkumar0897/Leetcode-Problem-s/tree/master/0342-power-of-four) |
 | [0368-largest-divisible-subset](https://github.com/ashtoshkumar0897/Leetcode-Problem-s/tree/master/0368-largest-divisible-subset) |
@@ -1849,6 +1850,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/ashtoshkumar0897/Leetcode-Problem-s/tree/master/0319-bulb-switcher) |
 | [2503-longest-subarray-with-maximum-bitwise-and](https://github.com/ashtoshkumar0897/Leetcode-Problem-s/tree/master/2503-longest-subarray-with-maximum-bitwise-and) |
 | [2533-bitwise-xor-of-all-pairings](https://github.com/ashtoshkumar0897/Leetcode-Problem-s/tree/master/2533-bitwise-xor-of-all-pairings) |
 | [2837-minimum-operations-to-make-the-integer-zero](https://github.com/ashtoshkumar0897/Leetcode-Problem-s/tree/master/2837-minimum-operations-to-make-the-integer-zero) |
