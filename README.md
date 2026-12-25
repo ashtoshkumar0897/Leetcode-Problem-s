@@ -732,6 +732,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ashtoshkumar0897/Leetcode-Problem-s/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/ashtoshkumar0897/Leetcode-Problem-s/tree/master/0486-predict-the-winner) |
 | [0670-maximum-swap](https://github.com/ashtoshkumar0897/Leetcode-Problem-s/tree/master/0670-maximum-swap) |
+| [0672-bulb-switcher-ii](https://github.com/ashtoshkumar0897/Leetcode-Problem-s/tree/master/0672-bulb-switcher-ii) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/ashtoshkumar0897/Leetcode-Problem-s/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [0788-rotated-digits](https://github.com/ashtoshkumar0897/Leetcode-Problem-s/tree/master/0788-rotated-digits) |
 | [0797-rabbits-in-forest](https://github.com/ashtoshkumar0897/Leetcode-Problem-s/tree/master/0797-rabbits-in-forest) |
@@ -858,6 +859,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0190-reverse-bits](https://github.com/ashtoshkumar0897/Leetcode-Problem-s/tree/master/0190-reverse-bits) |
 | [0342-power-of-four](https://github.com/ashtoshkumar0897/Leetcode-Problem-s/tree/master/0342-power-of-four) |
 | [0401-binary-watch](https://github.com/ashtoshkumar0897/Leetcode-Problem-s/tree/master/0401-binary-watch) |
+| [0672-bulb-switcher-ii](https://github.com/ashtoshkumar0897/Leetcode-Problem-s/tree/master/0672-bulb-switcher-ii) |
 | [0693-binary-number-with-alternating-bits](https://github.com/ashtoshkumar0897/Leetcode-Problem-s/tree/master/0693-binary-number-with-alternating-bits) |
 | [0756-pyramid-transition-matrix](https://github.com/ashtoshkumar0897/Leetcode-Problem-s/tree/master/0756-pyramid-transition-matrix) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/ashtoshkumar0897/Leetcode-Problem-s/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
@@ -1181,6 +1183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0301-remove-invalid-parentheses](https://github.com/ashtoshkumar0897/Leetcode-Problem-s/tree/master/0301-remove-invalid-parentheses) |
 | [0407-trapping-rain-water-ii](https://github.com/ashtoshkumar0897/Leetcode-Problem-s/tree/master/0407-trapping-rain-water-ii) |
 | [0417-pacific-atlantic-water-flow](https://github.com/ashtoshkumar0897/Leetcode-Problem-s/tree/master/0417-pacific-atlantic-water-flow) |
+| [0672-bulb-switcher-ii](https://github.com/ashtoshkumar0897/Leetcode-Problem-s/tree/master/0672-bulb-switcher-ii) |
 | [0787-sliding-puzzle](https://github.com/ashtoshkumar0897/Leetcode-Problem-s/tree/master/0787-sliding-puzzle) |
 | [0820-find-eventual-safe-states](https://github.com/ashtoshkumar0897/Leetcode-Problem-s/tree/master/0820-find-eventual-safe-states) |
 | [0945-snakes-and-ladders](https://github.com/ashtoshkumar0897/Leetcode-Problem-s/tree/master/0945-snakes-and-ladders) |
@@ -1328,6 +1331,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0386-lexicographical-numbers](https://github.com/ashtoshkumar0897/Leetcode-Problem-s/tree/master/0386-lexicographical-numbers) |
 | [0417-pacific-atlantic-water-flow](https://github.com/ashtoshkumar0897/Leetcode-Problem-s/tree/master/0417-pacific-atlantic-water-flow) |
 | [0472-concatenated-words](https://github.com/ashtoshkumar0897/Leetcode-Problem-s/tree/master/0472-concatenated-words) |
+| [0672-bulb-switcher-ii](https://github.com/ashtoshkumar0897/Leetcode-Problem-s/tree/master/0672-bulb-switcher-ii) |
 | [0820-find-eventual-safe-states](https://github.com/ashtoshkumar0897/Leetcode-Problem-s/tree/master/0820-find-eventual-safe-states) |
 | [0988-flip-equivalent-binary-trees](https://github.com/ashtoshkumar0897/Leetcode-Problem-s/tree/master/0988-flip-equivalent-binary-trees) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/ashtoshkumar0897/Leetcode-Problem-s/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
